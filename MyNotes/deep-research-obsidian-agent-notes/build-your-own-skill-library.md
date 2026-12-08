@@ -6,10 +6,11 @@ tags:
   - research/ai-engineering
   - research/agent-skills
 aliases:
-  - "8-Layer Agent Skill Architecture"
-  - "SKILL.md Architecture"
+  - 8-Layer Agent Skill Architecture
+  - SKILL.md Architecture
 status: complete
 sources_count: 9
+Paper-link: https://drive.google.com/file/d/1ithrUotyBW6FZBpMvYJBo1d9EKTFVUf4/view
 ---
 
 > [!abstract] Executive Summary
