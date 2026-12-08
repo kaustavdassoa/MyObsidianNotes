@@ -155,14 +155,14 @@ The LLM evaluation ecosystem spans open-source testing libraries, commercial obs
 
 Selecting an evaluation strategy requires balancing cost, latency, objectivity, and semantic expressiveness across grading mechanisms and judge models [1][2][13].
 
-| Dimension | Deterministic Code Assertions | Embedding / NLI Metrics (e.g., BERTScore, NLI) | LLM-as-a-Judge (Frontier API) | Fine-Tuned Open Judge (e.g., Prometheus 2) | Human Expert Evaluation |
-|---|---|---|---|---|---|
-| **Cost per 1k Evals** | Near \$0 (CPU only) | Low (local GPU/CPU) | Medium–High (API tokens) | Low–Medium (self-hosted GPU) | Very High (expert labor) |
-| **Latency** | Sub-millisecond | Tens of milliseconds | Hundreds of ms to seconds | Tens to hundreds of ms | Hours to days |
-| **Semantic Nuance** | None (structural only) | Moderate (similarity/entailment) | High (follows complex rubrics) | High (custom rubrics) [13] | Gold standard |
-| **Determinism** | 100% deterministic | Deterministic | Probabilistic (temperature-sensitive) | Probabilistic | Subject to inter-annotator drift |
-| **Primary Bias Risk** | Brittle to valid phrasing | Insensitive to subtle logic | Position, verbosity, self-enhancement [3] | Inherits training judge biases | Cognitive fatigue |
-| **Best Use Case** | JSON schemas, regex, unit tests [2] | Summarization NLI consistency, cosine checks [17] | Open-ended quality, RAG faithfulness [8] | High-volume private/on-prem evals [13] | Calibrating automated judges [1][17] |
+| Dimension             | Deterministic Code Assertions       | Embedding / NLI Metrics (e.g., BERTScore, NLI)    | LLM-as-a-Judge (Frontier API)             | Fine-Tuned Open Judge (e.g., Prometheus 2) | Human Expert Evaluation              |
+| --------------------- | ----------------------------------- | ------------------------------------------------- | ----------------------------------------- | ------------------------------------------ | ------------------------------------ |
+| **Cost per 1k Evals** | Near \$0 (CPU only)                 | Low (local GPU/CPU)                               | Medium–High (API tokens)                  | Low–Medium (self-hosted GPU)               | Very High (expert labor)             |
+| **Latency**           | Sub-millisecond                     | Tens of milliseconds                              | Hundreds of ms to seconds                 | Tens to hundreds of ms                     | Hours to days                        |
+| **Semantic Nuance**   | None (structural only)              | Moderate (similarity/entailment)                  | High (follows complex rubrics)            | High (custom rubrics) [13]                 | Gold standard                        |
+| **Determinism**       | 100% deterministic                  | Deterministic                                     | Probabilistic (temperature-sensitive)     | Probabilistic                              | Subject to inter-annotator drift     |
+| **Primary Bias Risk** | Brittle to valid phrasing           | Insensitive to subtle logic                       | Position, verbosity, self-enhancement [3] | Inherits training judge biases             | Cognitive fatigue                    |
+| **Best Use Case**     | JSON schemas, regex, unit tests [2] | Summarization NLI consistency, cosine checks [17] | Open-ended quality, RAG faithfulness [8]  | High-volume private/on-prem evals [13]     | Calibrating automated judges [1][17] |
 
 ### Frontier Judges vs. Reasoning Judges vs. Open Judges
 
